@@ -1,0 +1,44 @@
+.dietary-screen {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-3);
+  animation: fadeIn 0.4s ease-out;
+}
+
+.dietary-section {
+  margin-bottom: var(--space-4);
+}
+
+.section-label {
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-primary);
+  margin-bottom: var(--space-2);
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+.optional-badge {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-normal);
+  color: var(--color-text-secondary);
+  background-color: var(--color-bg-tertiary);
+  padding: 2px var(--space-1);
+  border-radius: var(--border-radius-sm);
+}
+
+.chip-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  .section-label {
+    font-size: var(--font-size-base);
+  }
+}
